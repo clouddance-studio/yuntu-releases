@@ -4,6 +4,8 @@ The [1.0.0-beta GitHub prerelease](1.0.0-beta/README.md) is published, with its 
 
 ## Release identity and future changes
 
+Use the [unsigned Store package check](store-candidate.md) to compare a new build with its editor release identity. This check never changes an archived target or grants release approval.
+
 The published release is fixed at **1.0.0-beta**, channel **beta**, Windows file version **1.0.0.0**. Its release branch is `release/1.0.0-beta`, and its tag is `v1.0.0-beta`. The original installer and matching build identity have been verified and archived. Keep published artifact bytes and their recorded identities intact. Future pushes, releases, attachment changes, and Store submissions require the corresponding explicit user authorization; the completed publication does not authorize later work automatically.
 
 Start with these materials:
